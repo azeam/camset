@@ -109,6 +109,8 @@ class Window(Gtk.Window):
                 continue
             elif line == "Camera Controls":
                 continue
+            elif line == "Image Processing Controls":
+                continue
             elif "0x" in line:
                 setting = line.split('0x', 1)[0].strip()
                 label_text = str.replace(setting, '_', ' ').title()
